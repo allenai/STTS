@@ -1,0 +1,19 @@
+[project]
+name = "molmo2-vllm-plugin"
+version = "0.0.1"
+description = "Molmo2 model plugin for vLLM"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+  "vllm==0.10.2",
+  "transformers",
+  "einops==0.8.1",
+  "pillow",
+]
+
+[project.entry-points."vllm.general_plugins"]
+molmo2_register = "molmo2_vllm_plugin.plugin:register"
+
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
