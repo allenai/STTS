@@ -53,7 +53,7 @@ torchrun --nproc-per-node 8 \
 
 The following arguments are specific to configuring STTS as described in our paper:
 
-* **`/path/to/pretrained/model`**: We fine-tune all STTS variants using the "Pretrain" checkpoints from Molmo2. Please download these checkpoints beforehand.
+* **`/path/to/pretrained/model`**: We fine-tune all STTS variants using [this](https://storage.googleapis.com/oe-training-public/Molmo2-STTS/Molmo2-4B-Lite-Pretrain.tar) checkpoint. Even though this checkpoint is pretrained with Qwen3-4B instead of Qwen3-4B-Instruct (what Molmo2 uses), it provides minimal performance difference (as demonstrated by our paper).
 * **`all-v5-video-academic-only`**: The data mixture we use, representing the video-QA subset of Molmo2-Data. Ensure you have downloaded the required data following the Molmo2 guidelines.
 * **`--use_temporal_video_olmo`**: A mandatory flag required to enable the STTS architecture.
 * **`--model.mm_preprocessor.topk=0.5`**: Defines the $k$% pruning ratio conducted by STTS (e.g., `0.5` removes 50% of all vision tokens from the input). *Note: Our code currently only supports 3x3 pooling.*
