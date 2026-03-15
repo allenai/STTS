@@ -29,6 +29,8 @@ class TemporalVitConfig(VitConfig):
     
     new_ref_threshold: float = 0.85
     """Used ONLY if `prune_method` is NOT `scorer`. If the average per-patch cosine similarity between the current frame and the reference patches are above this threshold, prune from the current frame. Otherwise, the entire current frame is retained and used as reference."""
+
+    merge: bool = False # deprecated
     
     prune_at: int = 3
     """Which layer to start pruning at."""
@@ -41,6 +43,10 @@ class TemporalVitConfig(VitConfig):
     sim_reg_loss_coefficient: float = 1
     
     rescale_bias_min: float = math.exp(-2)
+    
+    prune_from_frame: int = 0 # deprecated
+    
+    refill: bool = False # deprecated
     
     pruning_in_scorer: bool = True
 

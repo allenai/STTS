@@ -1,6 +1,6 @@
 # STTS: Unified Spatio-Temporal Token Scoring for Efficient Video VLMs
 
-[**arXiv**](#) | [**Checkpoints**](#)
+[**arXiv**](#) | [Molmo2-4B-Lite-30%](https://storage.googleapis.com/oe-training-public/Molmo2-STTS/Molmo2-4B-Lite-0.3.tar) | [Molmo2-4B-Lite-50%](https://storage.googleapis.com/oe-training-public/Molmo2-STTS/Molmo2-4B-Lite-0.5.tar)
 
 Welcome to the official repository for the paper: **Unified Spatio-Temporal Token Scoring for Efficient Video VLMs**. 
 
